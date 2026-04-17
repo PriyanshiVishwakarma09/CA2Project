@@ -43,4 +43,7 @@ The GitHub Actions pipeline automatically:
 - Runs on push and pull requests
 - Tests the application
 - Builds the Docker image
-- Deploys to cloud platform
+- Runs Docker container for testing
+- Validates the health endpoint
+
+**Status**: ✅ Fully operational and tested
