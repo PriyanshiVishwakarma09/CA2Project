@@ -1,0 +1,16 @@
+{
+  "name": "node-rest-api",
+  "version": "1.0.0",
+  "description": "Simple Node.js Express REST API with CI/CD pipeline",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["nodejs", "express", "rest-api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
